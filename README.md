@@ -3,7 +3,7 @@ Backend REST API untuk Sistem Catatan Akademik (Siakad) menggunakan Next.js (App
 
 # Dikerjakan oleh:
 1. Moh. Anwar Musadad - 23104410116
-2. Riza Kumalasari - 23104410112
+2. Muhammad Riza Kumalasari - 23104410112
 3. Miftakul Huda - 23104410099
 4. Mahsunah Ulfah - 25104415001
 
