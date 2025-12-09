@@ -28,4 +28,4 @@ Backend REST API untuk Sistem Catatan Akademik (Siakad) menggunakan Next.js (App
 - Protected (User/Admin): `/api/items/*` (DELETE hanya Admin)
 
 ## Testing
-Gunakan koleksi pada `postman/project-api-siakad.postman_collection.json`. Set `{{baseUrl}}` dan `{{token}}`.
+Gunakan koleksi pada `postman`. Set `{{baseUrl}}` dan `{{token}}`.
